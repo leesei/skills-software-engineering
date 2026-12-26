@@ -4,11 +4,13 @@ Skills that sit around the [mattpocock/skills](https://github.com/mattpocock/ski
 
 - `doc-layout` says where documents live
 - `design-with-docs` fills the design documents before implementation starts
+- `svg-diagrams` builds and maintains technical diagrams as Python stdlib scripts
 
 ## The skills
 
 - **`doc-layout`** _(model-invoked)_ — the default home for every project document (README, GLOSSARY, spec, ADR, design doc, tickets, agent scratch), who each one faces, which skill writes it, and the rules that keep one fact in one place. Other skills reach it when they need to know where an artifact belongs; `/setup-matt-pocock-skills` writes the per-repo instance it reads.
 - **`design-with-docs`** _(user-invoked)_ — the design pass between `grill-with-docs` and `to-spec`: grills the module shapes, decides interfaces and seams with the `codebase-design` vocabulary, and writes `docs/DESIGN.md` and the ADRs. The spec that follows copies the decided interfaces, so tickets slice shapes instead of inventing them.
+- **`svg-diagrams`** _(model-invoked)_ — creates or updates technical SVG diagrams from source facts, with hierarchical `<g>` containers, consistent geometry and paint order, a stdlib Python CLI, and DOM plus rendered-PNG verification.
 
 ## The flow
 
